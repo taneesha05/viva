@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Content Update</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    #content {
+      font-size: 20px;
+      margin: 20px;
+      color: darkblue;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Dynamic Webpage Example</h1>
+  <div id="content">Click the button to change this text!</div>
+  <button id="updateBtn">Update Content</button>
+
+  <script>
+    // Get references to DOM elements
+    const contentDiv = document.getElementById("content");
+    const button = document.getElementById("updateBtn");
+
+    // Array of messages to cycle through
+    const messages = [
+      "Hello, world!",
+      "JavaScript makes webpages dynamic!",
+      "DOM manipulation is powerful!",
+      "You just updated the content!",
+      "Keep clicking to see more!"
+    ];
+
+    let index = 0;
+
+    // Event listener for button click
+    button.addEventListener("click", () => {
+      contentDiv.textContent = messages[index];
+      index = (index + 1) % messages.length; // cycle through messages
+    });
+  </script>
+</body>
+</html>
