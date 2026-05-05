@@ -27,11 +27,11 @@
   <button id="updateBtn">Update Content</button>
 
   <script>
-    // Get references to DOM elements
+    
     const contentDiv = document.getElementById("content");
     const button = document.getElementById("updateBtn");
 
-    // Array of messages to cycle through
+    
     const messages = [
       "Hello, world!",
       "JavaScript makes webpages dynamic!",
@@ -42,10 +42,10 @@
 
     let index = 0;
 
-    // Event listener for button click
+    
     button.addEventListener("click", () => {
       contentDiv.textContent = messages[index];
-      index = (index + 1) % messages.length; // cycle through messages
+      index = (index + 1) % messages.length; 
     });
   </script>
 </body>
